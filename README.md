@@ -109,3 +109,13 @@ Pitch to Jordan Ellis, Vice President of Card Growth at Bear Down Bank: approve 
 **AI use:** ChatGPT helped organize the pitch, refine the writing, and review the slide sequence. Adobe Express was used to design and revise the presentation. I verified the calculations and recommendation against my Tableau analysis.
 
 **Training completed:** November 16, 2026**
+
+****November 23, 2026 · Brand Standard Application in Tableau**
+
+Rebranded a public IMDb movie dashboard, then built a brief for Alicia Grant, Manager of Advertiser Partnerships: should IMDb launch a family-friendly advertising package, and how does its engagement compare with R-rated movies?
+
+[Tableau workbook](PASTE-YOUR-TABLEAU-PUBLIC-LINK-HERE)
+
+One thing I’d change: I would select the dark theme and create the certificate grouping before formatting the dashboards so I would not need to redo colors or labels.
+
+AI use: Claude helped verify the assignment checklist, test calculations from the provided data, and edit the dashboard copy on November 23, 2026.**
