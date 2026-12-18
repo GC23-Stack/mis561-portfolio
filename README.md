@@ -1,121 +1,64 @@
-# MIS 561 Data Visualization Portfolio
+# Gibran Chavez | Business Analytics Portfolio
 
-This portfolio contains projects completed for **MIS 561: Data Visualization**. The work demonstrates experience with Excel, Tableau, Power BI through DataCamp, Adobe Express, and generative AI tools.
+## About Me
 
-## Tableau Projects
+I’m pursuing an MS in Business Analytics at the University of Arizona after working in operations and supply chain management. I’m aiming for business intelligence and data analyst roles. I use Tableau, Excel, and Power BI to turn a business question into a clear recommendation, starting with the decision a manager needs to make and checking every number before I share it.
 
-### Initial E-Commerce Profitability Analysis
+[Tableau Public](https://public.tableau.com/app/profile/gibran.chavez) · [LinkedIn](https://www.linkedin.com/in/gibran-chavez-70172717b/)
 
-- **Business question:** How can an exploratory profitability dashboard identify where the business is making and losing money?
-- **Tableau workbook:** [View the published workbook](https://public.tableau.com/app/profile/gibran.chavez/viz/AdvancinginExcelandTableau-Pt_1_17894315917030/ExploratoryDasboard?publish=yes)
-- **What I would improve:** If I completed this project again, I would plan earlier and spend more time refining the layout and formatting.
+## Featured Work
 
-### Account Profitability and Service Tiers
+### Pilot Wildcat Rewards in Texas and Colorado: 81 of 182 customers qualify
 
-- **Business question:** Which customer service tier should Southwest Office Solutions change to improve account profitability and reduce its cost to serve?
-- **Tableau workbook:** [View the published workbook](https://public.tableau.com/app/profile/gibran.chavez/viz/AdvancinginExcelandTableau-Pt_2_17900479988910/AccountPortfolioDashboard)
-- **What I would improve:** If I completed this project again, I would plan earlier and spend more time refining the dashboard design.
+**Client:** Bear Down Bank · **For:** Jordan Ellis, VP of Card Growth · **Decision:** which customer group should get the first Wildcat Rewards Card pilot mailing, and how many qualify
 
-### Card Portfolio Review: Contactless Readiness
+**Recommendation:** Mail the pilot offer to Texas and Colorado as one group. At the approved **670 FICO cutoff**, **81 of 182 customers qualify (44.51%)**, compared with **20.35%** nationwide. Texas supplies most of the eligible customers (68); Colorado has the higher rate (56.52%).
 
-- **Business question:** Which cards should Bear Down Bank prioritize for replacement based on their remaining time until expiration?
-- **Tableau workbook:** [View the published workbook](https://public.tableau.com/views/CardPortfolioReviewContactlessReadiness_17924448292580/DesignJustification?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-- **What I would improve:** If I completed this project again, I would add replacement-cost data so the bank could compare the urgency of each replacement group with its estimated financial impact.
+**Built with:** Tableau (relationships, FIXED LOD calculations, a Minimum FICO parameter, benchmark line, navigation buttons), Excel
 
-### Card Growth Analysis: Wildcat Rewards Offer
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/CardGrowthAnalysisWildcatRewardsOffer_17930709762210/ExploratoryDashboard?:showVizHome=no)
 
-- **Business question:** Which customer group should receive Bear Down Bank’s first Wildcat Rewards pilot mailing?
-- **Tableau workbook:** [View the published workbook](https://public.tableau.com/app/profile/gibran.chavez/viz/CardGrowthAnalysisWildcatRewardsOffer_17930709762210/ExploratoryDashboard#1)
-- **What I would improve:** If I completed this project again, I would compare additional customer segments before selecting the final pilot group.
+### Test a 30% cap on Office Supplies discounts: $28,465 less in the 2025 scenario
 
-## Power BI Training and Applied Work
+**Client:** Southwest Office Solutions · **For:** Marcus Reyes, VP of Sales · **Decision:** which discount policy should change, and what the change is worth
 
-### Introduction to Power BI
+**Recommendation:** Test a 30% cap on Office Supplies discounts. Applied to 2025 orders, the cap would have lowered discounts from **$67,606.48** to **$39,141.02**, or **$28,465.46** less across 226 order lines, assuming the same items and quantities sold. Track order volume and gross profit before making the cap permanent.
 
-- **Course provider:** DataCamp
-- **Date completed:** October 2, 2026
-- **Published Tableau story:** [View the course certificate and reflection](https://public.tableau.com/views/PowerBi-TrainingCertificate/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+**Built with:** Tableau (focus color, direct labels, show/hide information button, navigation), Excel
 
-Power BI automatically connects visuals and updates them when a filter or chart selection is made. In Excel, I had to filter and update the data and charts more manually. For similar reporting work, I would use Power BI because it makes reports interactive and saves time when analyzing different categories. I would still use Excel when I need to clean data or inspect calculations closely.
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_2_17900479988910/AccountPortfolioDashboard?:showVizHome=no)
 
-### Introduction to DAX in Power BI
+### Prioritize Tables for margin recovery: $16,937 loss
 
-- **Course provider:** DataCamp
-- **Date completed:** October 4, 2026
-- **Published Tableau story:** [View the course certificate and reflection](https://public.tableau.com/views/PowerBi-DataCampTrainingCertificateAddingDAX/PowerBI2?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+**Client:** Southwest Office Solutions · **For:** Anita Reyes, VP of Merchandising · **Decision:** which subcategory should go on the margin-recovery plan
 
-In Flex 4, I calculated the net contribution for each account tier after subtracting its cost to serve. In Power BI, I would build this calculation as a measure because it should recalculate whenever Anita or Marcus filters the report by tier, customer, or another category. If the calculation lives in the data model instead of inside an individual workbook, they can reuse it across visuals and always see updated results without manually changing formulas.
+**Recommendation:** Put Tables on the margin-recovery plan first. Tables lost **$16,937.44**, about five times the next-largest loss (Bookcases, **$3,313.70**; Supplies, **$1,239.75**).
 
-### Data Visualization in Power BI
+**Built with:** Tableau (action title, focus color, direct labels, dashboard filter actions), Excel
 
-- **Course provider:** DataCamp
-- **Date completed:** October 12, 2026
-- **Published Tableau story:** [View the course certificate and applied deliverable](https://public.tableau.com/views/PowerBi-DataCampTrainingCertificateAddingDAX/PowerBI3?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_1_17894315917030/ExploratoryDasboard?:showVizHome=no)
 
-#### Applied Deliverable
+## More Work
 
-Sarah, I am ready to contribute to business intelligence work at Southwest because I have used data to turn a business problem into a supported recommendation. In Flex 4, I created the **Inside Sales Service Cost** view, which showed that the tier cost **$143,600** to support **359 accounts** while producing a net contribution loss of **$16,821.86**. I would rebuild this view in Power BI using conditional formatting so the loss appears in red while profitable tiers remain neutral. This would help Marcus identify the problem tier immediately. I also created a **Net Contribution** calculation by subtracting cost to serve from profit. In Power BI, I would build it as a DAX measure so Anita or Marcus could filter by tier or account and receive updated results automatically.
+- [Card Portfolio Review: Contactless Readiness](https://public.tableau.com/views/CardPortfolioReviewContactlessReadiness_17948763948570/ExploratoryDash?:showVizHome=no) (Tableau) — grouped non-contactless cards by time until expiration to plan an early-replacement batch for Bear Down Bank.
+- [IMDb Movie Explorer: Brand Standard Application](https://public.tableau.com/app/profile/gibran.chavez/viz/ExploratoryDashboard_17954927362920/DesignJustification) (Tableau) — rebranded an IMDb dashboard and built a brief on a family-friendly advertising package.
+- [Data storytelling infographic](https://new.express.adobe.com/publishedV2/urn:aaid:sc:US:6c39075b-b8ae-54e7-9425-c6dc2f9e8208?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other) (Adobe Express, [PDF](adobe/chavez-data-storytelling.pdf)) — turned the Wildcat Rewards recommendation into a one-page executive visual.
+- [Product pitch](https://new.express.adobe.com/publishedV2/urn:aaid:sc:US:d914a120-ae76-5911-8aaa-9eca3d5febdc?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other) (Adobe Express, [PDF](adobe/chavez-product-pitch.pdf)) — pitched a six-week pilot and answered the strongest business objection.
 
-I would use Excel for data cleaning, quick calculations, and one-time analyses. I would use Tableau for polished public visualizations and visual stories. I would use Power BI for internal dashboards that require reusable measures, connected data, interactive filtering, and regular updates. My main experience gap is that I have not published and maintained a Power BI report that employees depend on. I would address this gap by publishing a practice report to Power BI Service, testing its permissions and scheduled refreshes, and asking users to test it before treating it as a production report.
+## Training and Credentials
 
-**AI acknowledgment:** ChatGPT was used to help organize and edit this response while preserving my project evidence and conclusions.
+- [Power BI training and statements of accomplishment](power-bi/) — DataCamp: Introduction to Power BI, Introduction to DAX in Power BI, Data Visualization in Power BI
+- [Adobe Express work samples](adobe/) — Data Storytelling with Adobe Express; Product Pitch with Generative AI
+- [AI Fluency: Framework & Foundations certificate and AI work](ai/)
 
-## Adobe Express Work Sample
+## How I Use AI
 
-### November 2, 2026 — Data Storytelling with Adobe Express
+I use AI as a fast second opinion: critiquing a dashboard against the Storytelling with Data framework, tightening my writing, and suggesting other ways to frame a decision. I don’t use it to produce or validate my numbers; I check every calculation, filter, and label against the source data and decide which suggestions to keep. [See my critiques, decisions, and certificate](ai/).
 
-This work sample was prepared for **Jordan Ellis, Vice President of Card Growth at Bear Down Bank**. It recommends launching the Wildcat Rewards Card pilot in Texas and Colorado, where **81 of 182 customers qualify**, producing a **44.51% eligibility rate—2.19 times the nationwide rate**.
+## Course Log
 
-- **Adobe Express project:** [View the published infographic](https://new.express.adobe.com/publishedV2/urn:aaid:sc:US:6c39075b-b8ae-54e7-9425-c6dc2f9e8208?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
-- **Work sample PDF:** [View the PDF](https://github.com/GC23-Stack/mis561-portfolio/blob/main/adobe/chavez-data-storytelling.pdf)
-- **Training completed:** November 2, 2026
-
-#### Design Choice
-
-I used a benchmarked bar chart because Jordan needs to compare Texas and Colorado directly with the **20.35% nationwide eligibility rate** while also seeing the number of qualified customers. I considered using a state map but rejected it because differences in geographic size would make the eligibility-rate comparison less precise. I removed the generation and FICO breakdowns from the exploratory dashboard so the final infographic remains focused on the pilot-location decision.
-
-#### Generative AI Disclosure
-
-OpenAI. (2026). *ChatGPT (GPT-5)* [Large language model]. [https://chatgpt.com/](https://chatgpt.com/)
-
-ChatGPT was used on November 2, 2026, to review the visual design and develop the Adobe Express revision prompt. The user prompt submitted to ChatGPT was: “Make me a prompt to fix this issue.”
-
-Adobe. (2026). *Adobe Express* [Generative design tool]. [https://www.adobe.com/express/](https://www.adobe.com/express/)
-
-Adobe Express was used on November 2, 2026, to generate and revise the infographic layout.
-
-#### Adobe Express Prompt
-
-> Redesign the existing page as a professional one-page US Letter portrait infographic (8.5 × 11 inches) for CG Analytics. Remove “Contact Us,” “Join Now,” “Watch More,” the arrow, decorative orange blocks, “2029,” and the Tableau “Learn about the design” button. Make the data visualization large, sharp, and easy to read.
->
-> Headline: “Launch the Wildcat Rewards Pilot in Texas and Colorado.”
->
-> Subheadline: “81 of 182 customers qualify at 44.51%—2.19× the nationwide rate.”
->
-> Show three clearly labeled horizontal bars: Colorado 56.52% (13 of 23), Texas 42.77% (68 of 159), and Nationwide 20.35% (407 of 2,000). Add one short callout: “Texas offers scale; Colorado leads in qualification rate.”
->
-> Place the CG Analytics wordmark at the top. Use a white background, navy #17324D, teal #1F6F78, and light gray #F4F6F8 with accessible contrast. Do not invent or change data.
->
-> Add this exact footer: “Prepared for Data Visualization Course, University of Arizona. Course scenario using a provided dataset.”****
-
-**## November 16, 2026 · Product Pitch with Generative AI in Adobe Express
-
-Pitch to Jordan Ellis, Vice President of Card Growth at Bear Down Bank: approve a six-week Wildcat Rewards pilot in Texas and Colorado for 81 qualified customers.
-
-[Pitch deck (PDF)](https://github.com/GC23-Stack/mis561-portfolio/blob/main/adobe/chavez-product-pitch.pdf) · [Adobe Express presentation](https://new.express.adobe.com/publishedV2/urn:aaid:sc:US:d914a120-ae76-5911-8aaa-9eca3d5febdc?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
-
-**Toughest objection:** “Why not start in Texas alone?” Slide 6 explains that Texas provides the larger test audience, while Colorado provides a higher-concentration comparison. Including both states will produce stronger evidence for deciding whether Bear Down Bank should expand the offer.
-
-**AI use:** ChatGPT helped organize the pitch, refine the writing, and review the slide sequence. Adobe Express was used to design and revise the presentation. I verified the calculations and recommendation against my Tableau analysis.
-
-**Training completed:** November 16, 2026**
-
-****November 23, 2026 · Brand Standard Application in Tableau**
-
-Rebranded a public IMDb movie dashboard, then built a brief for Alicia Grant, Manager of Advertiser Partnerships: should IMDb launch a family-friendly advertising package, and how does its engagement compare with R-rated movies?
-
-[Tableau workbook](PASTE-YOUR-TABLEAU-PUBLIC-LINK-HERE)
-
-One thing I’d change: I would select the dark theme and create the certificate grouping before formatting the dashboards so I would not need to redo colors or labels.
-
-AI use: Claude helped verify the assignment checklist, test calculations from the provided data, and edit the dashboard copy on November 23, 2026.**
+- **Advancing in Excel & Tableau, Pts. 1–4** (Sept.–Nov. 2026) — Southwest Office Solutions and Bear Down Bank case work; Pts. 1, 2, and 4 are revised above.
+- **Power BI flexes** (Sept.–Oct. 2026) — three DataCamp courses, with reflections in the [Power BI story](https://public.tableau.com/views/PowerBi-TrainingCertificate/PowerBIStory).
+- **Data Storytelling with Adobe Express** (Nov. 2, 2026) and **Product Pitch with Generative AI** (Nov. 16, 2026) — see [adobe](adobe/).
+- **Brand Standard Application in Tableau** (Nov. 23, 2026) — IMDb rebrand, listed under More Work.
+- **Tableau and GitHub Portfolio Refinement** (Dec. 2026) — restructured this page from a course log into a portfolio.
